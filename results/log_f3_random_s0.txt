@@ -1,0 +1,16 @@
+[f3_random_s0] train (3201, 350, 30)  test (960, 350, 30)  tokens 25  threads 2
+  pretrain ep   1/40 alpha=0.0000 rec_loss=1.1624 sec=2.6600
+  pretrain ep   4/40 alpha=0.0000 rec_loss=0.3520 sec=2.5500
+  pretrain ep   8/40 alpha=0.0000 rec_loss=0.2812 sec=2.3700
+  pretrain ep  12/40 alpha=0.0000 rec_loss=0.2476 sec=2.8800
+  pretrain ep  16/40 alpha=0.0000 rec_loss=0.2794 sec=3.0000
+  pretrain ep  20/40 alpha=0.0000 rec_loss=0.2341 sec=2.7800
+  pretrain ep  24/40 alpha=0.0000 rec_loss=0.2291 sec=2.7400
+  pretrain ep  28/40 alpha=0.0000 rec_loss=0.2307 sec=2.8400
+  pretrain ep  32/40 alpha=0.0000 rec_loss=0.2247 sec=2.9900
+  pretrain ep  36/40 alpha=0.0000 rec_loss=0.2306 sec=2.8800
+  pretrain ep  40/40 alpha=0.0000 rec_loss=0.2235 sec=4.7800
+  mechanism: {"test_rec_loss": 0.1121, "spearman_energy_vs_loss": 0.8097}
+  labels 100%: linear-probe acc 0.0448 | fine-tune acc 0.0333 f1 0.0243 (1.4 min)
+  labels  10%: linear-probe acc 0.0563 | fine-tune acc 0.0448 f1 0.0308 (0.4 min)
+[f3_random_s0] done in 3.88 min

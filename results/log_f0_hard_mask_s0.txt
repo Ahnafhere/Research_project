@@ -1,0 +1,16 @@
+[f0_hard_mask_s0] train (3200, 350, 30)  test (961, 350, 30)  tokens 25  threads 2
+  pretrain ep   1/40 alpha=0.0000 rec_loss=1.2033 sec=5.8500 rank_loss=0.6777 train_spearman=0.3099
+  pretrain ep   4/40 alpha=0.0000 rec_loss=0.4276 sec=4.9500 rank_loss=0.3928 train_spearman=0.7913
+  pretrain ep   8/40 alpha=0.0556 rec_loss=0.3243 sec=6.0300 rank_loss=0.3343 train_spearman=0.8325
+  pretrain ep  12/40 alpha=0.1111 rec_loss=0.3197 sec=6.4200 rank_loss=0.3250 train_spearman=0.8418
+  pretrain ep  16/40 alpha=0.1667 rec_loss=0.3211 sec=6.1300 rank_loss=0.2991 train_spearman=0.8621
+  pretrain ep  20/40 alpha=0.2222 rec_loss=0.3210 sec=6.4100 rank_loss=0.2840 train_spearman=0.8741
+  pretrain ep  24/40 alpha=0.2778 rec_loss=0.3222 sec=6.7100 rank_loss=0.2665 train_spearman=0.8888
+  pretrain ep  28/40 alpha=0.3333 rec_loss=0.3242 sec=13.5700 rank_loss=0.2580 train_spearman=0.8950
+  pretrain ep  32/40 alpha=0.3889 rec_loss=0.3244 sec=9.8800 rank_loss=0.2478 train_spearman=0.9019
+  pretrain ep  36/40 alpha=0.4444 rec_loss=0.3254 sec=8.5300 rank_loss=0.2397 train_spearman=0.9075
+  pretrain ep  40/40 alpha=0.5000 rec_loss=0.3312 sec=28.1500 rank_loss=0.2326 train_spearman=0.9123
+  mechanism: {"test_rec_loss": 0.3458, "spearman_energy_vs_loss": 0.8277, "spearman_diff_vs_loss": 0.8546, "spearman_diff_vs_energy": 0.8536}
+  labels 100%: linear-probe acc 0.1030 | fine-tune acc 0.1467 f1 0.1118 (1.2 min)
+  labels  10%: linear-probe acc 0.0812 | fine-tune acc 0.0884 f1 0.0876 (0.4 min)
+[f0_hard_mask_s0] done in 7.2 min

@@ -1,0 +1,4 @@
+[f4_supervised_s0] train (3201, 350, 30)  test (960, 350, 30)  tokens 25  threads 2
+  labels 100%: linear-probe acc 0.0281 | fine-tune acc 0.0354 f1 0.0317 (1.1 min)
+  labels  10%: linear-probe acc 0.0292 | fine-tune acc 0.0083 f1 0.0104 (0.3 min)
+[f4_supervised_s0] done in 1.43 min

@@ -1,0 +1,147 @@
+{
+ "n_samples": 4161,
+ "chance_volunteer": 0.1155972122086037,
+ "chance_activity": 0.06272530641672674,
+ "static_profile_predicts_volunteer": 0.9007448171576323,
+ "static_profile_predicts_activity": 0.13626662203342876,
+ "dynamic_profile_predicts_volunteer": 0.602257826207406,
+ "dynamic_profile_predicts_activity": 0.17255431018561268,
+ "log_length_variance_explained_by_volunteer": 0.6791808947674107,
+ "log_length_variance_explained_by_activity": 0.06478963162783591,
+ "per_volunteer": {
+  "A": {
+   "n": 481,
+   "median_raw_length": 205.0,
+   "mean_db": 19.724035263061523,
+   "mean_within_recording_temporal_sd_db": 0.9918196201324463
+  },
+  "B": {
+   "n": 480,
+   "median_raw_length": 200.0,
+   "mean_db": 20.600372314453125,
+   "mean_within_recording_temporal_sd_db": 0.875494658946991
+  },
+  "C": {
+   "n": 480,
+   "median_raw_length": 205.0,
+   "mean_db": 18.413578033447266,
+   "mean_within_recording_temporal_sd_db": 1.0928902626037598
+  },
+  "D": {
+   "n": 320,
+   "median_raw_length": 381.5,
+   "mean_db": 19.485010147094727,
+   "mean_within_recording_temporal_sd_db": 1.556652307510376
+  },
+  "E": {
+   "n": 320,
+   "median_raw_length": 351.0,
+   "mean_db": 20.68988037109375,
+   "mean_within_recording_temporal_sd_db": 1.4041566848754883
+  },
+  "F": {
+   "n": 160,
+   "median_raw_length": 402.0,
+   "mean_db": 22.90133285522461,
+   "mean_within_recording_temporal_sd_db": 0.8372977375984192
+  },
+  "G": {
+   "n": 480,
+   "median_raw_length": 287.0,
+   "mean_db": 21.00299072265625,
+   "mean_within_recording_temporal_sd_db": 1.0086321830749512
+  },
+  "H": {
+   "n": 480,
+   "median_raw_length": 286.0,
+   "mean_db": 21.288660049438477,
+   "mean_within_recording_temporal_sd_db": 0.7502833604812622
+  },
+  "I": {
+   "n": 480,
+   "median_raw_length": 285.0,
+   "mean_db": 21.46971321105957,
+   "mean_within_recording_temporal_sd_db": 1.011391043663025
+  },
+  "J": {
+   "n": 480,
+   "median_raw_length": 297.0,
+   "mean_db": 20.995786666870117,
+   "mean_within_recording_temporal_sd_db": 0.8539314866065979
+  }
+ },
+ "handcrafted_rf_within_volunteer_cv": {
+  "A": 0.8378436426116839,
+  "B": 0.8208333333333334,
+  "C": 0.8729166666666666,
+  "D": 0.53125,
+  "E": 0.48125,
+  "F": 0.45,
+  "G": 0.33125,
+  "H": 0.6604166666666667,
+  "I": 0.6416666666666666,
+  "J": 0.6395833333333333
+ },
+ "handcrafted_rf_across_volunteers": {
+  "GH->IJ": {
+   "accuracy": 0.15625,
+   "distinct_classes_predicted": 16,
+   "share_of_predictions_in_top2_classes": 0.2989583333333333,
+   "distinct_top_predicted_class_over_true_classes": 8
+  },
+  "IJ->GH": {
+   "accuracy": 0.12604166666666666,
+   "distinct_classes_predicted": 16,
+   "share_of_predictions_in_top2_classes": 0.46875,
+   "distinct_top_predicted_class_over_true_classes": 5
+  },
+  "AB->C": {
+   "accuracy": 0.16875,
+   "distinct_classes_predicted": 13,
+   "share_of_predictions_in_top2_classes": 0.7520833333333333,
+   "distinct_top_predicted_class_over_true_classes": 4
+  },
+  "DE->F": {
+   "accuracy": 0.05625,
+   "distinct_classes_predicted": 8,
+   "share_of_predictions_in_top2_classes": 0.86875,
+   "distinct_top_predicted_class_over_true_classes": 2
+  },
+  "GHIJ->ABC": {
+   "accuracy": 0.07217210270645386,
+   "distinct_classes_predicted": 16,
+   "share_of_predictions_in_top2_classes": 0.3934767522553782,
+   "distinct_top_predicted_class_over_true_classes": 7
+  },
+  "GHIJ->DEF": {
+   "accuracy": 0.065,
+   "distinct_classes_predicted": 15,
+   "share_of_predictions_in_top2_classes": 0.6825,
+   "distinct_top_predicted_class_over_true_classes": 2
+  },
+  "ABC->GHIJ": {
+   "accuracy": 0.07604166666666666,
+   "distinct_classes_predicted": 14,
+   "share_of_predictions_in_top2_classes": 0.6421875,
+   "distinct_top_predicted_class_over_true_classes": 3
+  },
+  "DEF->GHIJ": {
+   "accuracy": 0.08385416666666666,
+   "distinct_classes_predicted": 16,
+   "share_of_predictions_in_top2_classes": 0.4640625,
+   "distinct_top_predicted_class_over_true_classes": 3
+  },
+  "ABC->DEF": {
+   "accuracy": 0.06875,
+   "distinct_classes_predicted": 11,
+   "share_of_predictions_in_top2_classes": 0.62,
+   "distinct_top_predicted_class_over_true_classes": 2
+  },
+  "DEF->ABC": {
+   "accuracy": 0.0777238029146426,
+   "distinct_classes_predicted": 16,
+   "share_of_predictions_in_top2_classes": 0.5683553088133241,
+   "distinct_top_predicted_class_over_true_classes": 3
+  }
+ }
+}
