@@ -12,8 +12,8 @@ Output: data/wiar_350.npz with
   raw_len int64 (N,)         original sequence length
 
 Usage:
-  python prepare_wiar.py --data "D:/hybrid (1)/data" --out data/wiar_350.npz
-  python prepare_wiar.py --data "D:/hybrid (1)/data" --out data/wiar_rs350.npz --length_mode resample
+  python prepare_wiar.py --data path/to/WiAR/data --out data/wiar_350.npz
+  python prepare_wiar.py --data path/to/WiAR/data --out data/wiar_rs350.npz --length_mode resample
 """
 import argparse
 import glob

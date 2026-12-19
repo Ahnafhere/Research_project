@@ -2,7 +2,7 @@
 
 The original project (84.96% test accuracy) used a random stratified split, so
 the same volunteers appeared in training and test. This script trains the same
-architecture (copied from D:/hybrid (1)/hybrid/model.py) on the leave-two-
+architecture (copied from the course project's model.py) on the leave-two-
 volunteers-out folds used by csi_mae.py, with the original optimiser settings
 (Adam, lr 1e-3, weight decay 1e-4, cosine schedule) and a fixed epoch budget.
 
